@@ -6,3 +6,7 @@
 2. Capture new insights locally in `docs/learnings.json` (`proposed`) via the `cross-repo-learnings` skill.
 3. PM loop: skill **autonomous-pm-loop** — disabled unless `.cursor/pm/enabled` exists.
 4. Append joint session time per `.cursor/rules/joint-time-log.mdc`.
+
+## Verify gate
+
+Before ship: `npm run check-build` must pass.
