@@ -31,3 +31,5 @@ vite.config.ts.timestamp-*
 
 # Build artifacts
 static/radiant-shaders.zip
+.cursor/pm/enabled
+.cursor/pm/state.json.tmp
